@@ -1,5 +1,6 @@
 ﻿import component from "@/locales/en-US/component";
 import { icons } from "antd/lib/image/PreviewGroup";
+import path from "path";
 
 export default [
 	{
@@ -48,14 +49,26 @@ export default [
 	{
 		path:'/baitap1',
 		name:'Baitap1',
-		icon:'',
+		icon:'PlusCircleOutlined',
 		component:'./Baitap1',
 	},
 	{
 		path:'/baitap2',
 		name:'Baitap2',
-		icon:'',
+		icon:'PlusCircleOutlined',
 		component:'./Baitap2',
+	},
+	{
+		path:'/th02-bai1',
+		name:'th02-bai1',
+		icon:'PlusCircleOutlined',
+		component:'./th02-bai1'
+	},
+	{
+		path:'/th02-bai2',
+		name:'th02-bai2',
+		icon:'PlusCircleOutlined',
+		component:'./th02-bai2'
 	},
 	// DANH MUC HE THONG
 	// {
