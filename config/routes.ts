@@ -70,6 +70,12 @@ export default [
 		icon:'PlusCircleOutlined',
 		component:'./th02-bai2'
 	},
+	{
+		path:'/th03-quanly',
+		name:'th03-quanly',
+		icon:'PlusCircleOutlined',
+		component:'./th03-quanly'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
