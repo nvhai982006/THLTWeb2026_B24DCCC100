@@ -1,4 +1,4 @@
-// ===== Types =====
+
 export interface Service {
     id: string;
     name: string;
@@ -33,7 +33,6 @@ export interface Review {
     reply: string;
 }
 
-// ===== Constants & Helpers =====
 export const KEYS = {
     services: 'booking_services',
     staffs: 'booking_staffs',
