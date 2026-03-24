@@ -1,4 +1,4 @@
-﻿import component from "@/locales/en-US/component";
+import component from "@/locales/en-US/component";
 import { icons } from "antd/lib/image/PreviewGroup";
 import path from "path";
 
@@ -76,6 +76,12 @@ export default [
 		icon:'PlusCircleOutlined',
 		component:'./th03-quanly'
 	},
+	{
+		path:'/th04-quanlyvanbang',
+		name:'th04-quanlyvanbang',
+		icon:'PlusCircleOutlined',
+		component:'./th04-quanlyvanbang'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
@@ -90,28 +96,28 @@ export default [
 	// 	],
 	// },
 
-	{
-		path: '/notification',
-		routes: [
-			{
-				path: './subscribe',
-				exact: true,
-				component: './ThongBao/Subscribe',
-			},
-			{
-				path: './check',
-				exact: true,
-				component: './ThongBao/Check',
-			},
-			{
-				path: './',
-				exact: true,
-				component: './ThongBao/NotifOneSignal',
-			},
-		],
-		layout: false,
-		hideInMenu: true,
-	},
+	// {
+	// 	path: '/notification',
+	// 	routes: [
+	// 		{
+	// 			path: './subscribe',
+	// 			exact: true,
+	// 			component: './ThongBao/Subscribe',
+	// 		},
+	// 		{
+	// 			path: './check',
+	// 			exact: true,
+	// 			component: './ThongBao/Check',
+	// 		},
+	// 		{
+	// 			path: './',
+	// 			exact: true,
+	// 			component: './ThongBao/NotifOneSignal',
+	// 		},
+	// 		],
+	// 		layout: false,
+	// 		hideInMenu: true,
+	// 	},
 	{
 		path: '/',
 	},
