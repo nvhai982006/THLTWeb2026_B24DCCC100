@@ -15,7 +15,6 @@ const TabTraCuu: React.FC<Props> = ({ diplomas, decisions, setDecisions, save })
     const [searchResults, setSearchResults] = React.useState<Diploma[]>([]);
 
     const handleSearch = (values: any) => {
-        // FIXED: Relaxed search requirement to at least 1 parameter
         const paramsEntered = Object.keys(values).filter(k => values[k]).length;
         if (paramsEntered < 1) {
             message.warning('Vui lòng nhập ít nhất 1 tham số để tra cứu!');
@@ -36,8 +35,7 @@ const TabTraCuu: React.FC<Props> = ({ diplomas, decisions, setDecisions, save })
 
         if (results.length > 0) {
             message.success(`Tìm thấy ${results.length} văn bằng!`);
-            
-            // FIXED: Immutable state update for lookupCount
+
             const updatedDecisions = decisions.map(d => {
                 const foundInResults = results.filter(res => res.decisionId === d.id).length;
                 if (foundInResults > 0) {
@@ -49,7 +47,7 @@ const TabTraCuu: React.FC<Props> = ({ diplomas, decisions, setDecisions, save })
             setDecisions(updatedDecisions);
             save('vb_decisions', updatedDecisions);
         } else {
-            setSearchResults([]); // Ensure results are cleared if search fails
+            setSearchResults([]);
             message.error('Không tìm thấy văn bằng nào khớp với thông tin!');
         }
     };

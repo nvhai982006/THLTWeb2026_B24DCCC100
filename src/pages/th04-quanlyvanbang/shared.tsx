@@ -1,4 +1,3 @@
-// === TYPES ===
 export interface Book {
     id: string;
     year: number;
@@ -8,7 +7,7 @@ export interface Book {
 export interface Decision {
     id: string;
     decisionNumber: string;
-    date: string; // YYYY-MM-DD
+    date: string; 
     bookId: string;
     summary?: string;
     lookupCount: number;
@@ -27,11 +26,10 @@ export interface Diploma {
     diplomaNumber: string;
     studentId: string;
     fullName: string;
-    dob: string; // YYYY-MM-DD
+    dob: string;
     dynamicData: Record<string, any>;
 }
 
-// === LOCAL STORAGE HELPERS ===
 export const KEYS = {
     books: 'vb_books',
     decisions: 'vb_decisions',

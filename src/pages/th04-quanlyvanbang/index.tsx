@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Card, Tabs, Modal, Form, message } from 'antd';
-import dayjs from 'dayjs';
+
 import { KEYS, loadLS, saveLS, Book, Decision, Config, Diploma } from './shared';
 import ModalContent from './ModalContent';
 import TabSoQuyetDinh from './TabSoQuyetDinh';
@@ -9,19 +9,18 @@ import TabVanBang from './TabVanBang';
 import TabTraCuu from './TabTraCuu';
 
 const QuanLyVanBang: React.FC = () => {
-    // === 1. STATES DỮ LIỆU ===
+
     const [books, setBooks] = useState<Book[]>([]);
     const [decisions, setDecisions] = useState<Decision[]>([]);
     const [configs, setConfigs] = useState<Config[]>([]);
     const [diplomas, setDiplomas] = useState<Diploma[]>([]);
     
-    // States cho UI
+
     const [activeTab, setActiveTab] = useState('1');
     const [isModalOpen, setIsModalOpen] = useState(false);
     const [modalType, setModalType] = useState(''); 
     const [form] = Form.useForm();
 
-    // === 2. LOAD DATA ===
     useEffect(() => {
         setBooks(loadLS<Book>(KEYS.books));
         setDecisions(loadLS<Decision>(KEYS.decisions));
@@ -31,7 +30,7 @@ const QuanLyVanBang: React.FC = () => {
 
     const save = (key: string, data: any) => saveLS(key, data);
 
-    // === 3. XỬ LÝ SUBMIT FORM ===
+
     const handleFinish = (values: any) => {
         const id = Date.now().toString();
 
@@ -68,12 +67,10 @@ const QuanLyVanBang: React.FC = () => {
             if (bookIndex === -1) return message.error('Không tìm thấy sổ văn bằng!');
 
             const newEntryNumber = (books[bookIndex].currentEntry || 0) + 1;
-            
-            // Cập nhật sổ (Immutable)
+
             const updatedBooks = books.map((b, idx) => idx === bookIndex ? { ...b, currentEntry: newEntryNumber } : b);
             setBooks(updatedBooks); save(KEYS.books, updatedBooks);
 
-            // Xử lý dữ liệu động
             const dynamicData: any = {};
             configs.forEach(c => {
                 let val = values[`dynamic_${c.id}`];
@@ -101,9 +98,7 @@ const QuanLyVanBang: React.FC = () => {
         form.resetFields();
     };
 
-    // === 4. XÓA DỮ LIỆU ===
     const handleDelete = (id: string, type: string) => {
-        // Data Integrity Check
         if (type === 'book') {
             const hasDecision = decisions.some(d => d.bookId === id);
             if (hasDecision) return message.warning('Không thể xóa Sổ đã có Quyết định! Vui lòng xóa các Quyết định liên quan trước.');

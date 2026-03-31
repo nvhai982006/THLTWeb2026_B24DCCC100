@@ -47,40 +47,46 @@ export default [
 		component: './TodoList',
 	},
 	{
-		path:'/baitap1',
-		name:'Baitap1',
-		icon:'PlusCircleOutlined',
-		component:'./Baitap1',
+		path: '/baitap1',
+		name: 'Baitap1',
+		icon: 'PlusCircleOutlined',
+		component: './Baitap1',
 	},
 	{
-		path:'/baitap2',
-		name:'Baitap2',
-		icon:'PlusCircleOutlined',
-		component:'./Baitap2',
+		path: '/baitap2',
+		name: 'Baitap2',
+		icon: 'PlusCircleOutlined',
+		component: './Baitap2',
 	},
 	{
-		path:'/th02-bai1',
-		name:'th02-bai1',
-		icon:'PlusCircleOutlined',
-		component:'./th02-bai1'
+		path: '/th02-bai1',
+		name: 'th02-bai1',
+		icon: 'PlusCircleOutlined',
+		component: './th02-bai1'
 	},
 	{
-		path:'/th02-bai2',
-		name:'th02-bai2',
-		icon:'PlusCircleOutlined',
-		component:'./th02-bai2'
+		path: '/th02-bai2',
+		name: 'th02-bai2',
+		icon: 'PlusCircleOutlined',
+		component: './th02-bai2'
 	},
 	{
-		path:'/th03-quanly',
-		name:'th03-quanly',
-		icon:'PlusCircleOutlined',
-		component:'./th03-quanly'
+		path: '/th03-quanly',
+		name: 'th03-quanly',
+		icon: 'PlusCircleOutlined',
+		component: './th03-quanly'
 	},
 	{
-		path:'/th04-quanlyvanbang',
-		name:'th04-quanlyvanbang',
-		icon:'PlusCircleOutlined',
-		component:'./th04-quanlyvanbang'
+		path: '/th04-quanlyvanbang',
+		name: 'th04-quanlyvanbang',
+		icon: 'PlusCircleOutlined',
+		component: './th04-quanlyvanbang'
+	},
+	{
+		path: '/th05',
+		name: 'th05',
+		icon: 'PlusCircleOutlined',
+		component: './th05'
 	},
 	// DANH MUC HE THONG
 	// {
