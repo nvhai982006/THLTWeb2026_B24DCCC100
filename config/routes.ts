@@ -88,6 +88,12 @@ export default [
 		icon: 'PlusCircleOutlined',
 		component: './th05'
 	},
+	{
+		path: '/th06',
+		name: 'th06',
+		icon: 'PlusCircleOutlined',
+		component: './th06'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
