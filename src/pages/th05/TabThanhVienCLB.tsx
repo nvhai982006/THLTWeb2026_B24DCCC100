@@ -32,7 +32,10 @@ const TabThanhVienCLB: React.FC<Props> = ({ members, clubs, handleMoveMembers })
     ];
 
     const handleConfirmMove = () => {
-        if (!targetClubId) return message.error('Vui lòng chọn CLB chuyển đến!');
+        if (!targetClubId) {
+            message.error('Vui lòng chọn CLB chuyển đến!');
+            return;
+        }
         handleMoveMembers(selectedRowKeys as string[], targetClubId);
         setIsMoveModalVisible(false);
         setSelectedRowKeys([]);

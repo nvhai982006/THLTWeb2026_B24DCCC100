@@ -29,7 +29,7 @@ const ArticleModal: React.FC<ArticleModalProps> = ({ open, editingId, tags, arti
     return (
         <Modal
             title={editingId ? 'Sửa bài viết' : 'Thêm bài viết mới'}
-            open={open}
+            visible={open}
             onCancel={onCancel}
             onOk={handleOk}
             width={800}

@@ -103,7 +103,7 @@ const AdminTags: React.FC<AdminTagsProps> = ({ tags, articles, onUpdate }) => {
 
             <Modal
                 title={editingId ? 'Sửa Thẻ' : 'Thêm Thẻ'}
-                open={isModalOpen}
+                visible={isModalOpen}
                 onCancel={handleCloseModal}
                 onOk={() => form.submit()}
             >
